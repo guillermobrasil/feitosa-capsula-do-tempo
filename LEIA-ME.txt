@@ -1,0 +1,5 @@
+FEITOSA — O TEMPO NÃO APAGA GRANDES AMIZADES
+Abra index.html para experimentar. O vídeo original está em assets/homenagem.mp4.
+Para personalizar: coloque fotos na pasta assets e edite conteudo.js seguindo o exemplo comentado. Preencha homenagem para substituir o texto final. Para trocar o vídeo, copie o novo MP4 para assets e ajuste o caminho em conteudo.js.
+Publicação: envie a pasta inteira (index.html, conteudo.js e assets) a uma hospedagem estática HTTPS de sua preferência. Compartilhe o endereço público gerado pela hospedagem. Não há dependências externas, cadastro para visitantes nem servidor necessário. O link público não foi criado nesta sessão. Qualquer pessoa com acesso ao endereço poderá ver o conteúdo; use hospedagem com acesso restrito se precisar de privacidade.
+O navegador pode bloquear reprodução automática com som; nesse caso, o controle nativo de reprodução permite iniciar o vídeo. O arquivo original não foi editado.
